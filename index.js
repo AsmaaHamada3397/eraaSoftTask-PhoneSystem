@@ -1,4 +1,4 @@
-const products = ["phone 1", "phone 2", "phone 3", "phone 4", "phone 5"];
+const products = ["Samsung S20", "iphone 16", "xiaomi 12", "samsung s10", "iphone 14"];
 const prices = [1000, 2000, 3000, 4000, 5000];
 const stocks = [10, 20, 30, 40, 50];
 
@@ -13,8 +13,9 @@ let showProducts = () => {
         el +
         " => Price: " +
         prices[index] +
-        " => Stock: " +
-        stocks[index],
+        " $ => Stock: " +
+        stocks[index] +
+        " pcs"
     );
   });
 };
